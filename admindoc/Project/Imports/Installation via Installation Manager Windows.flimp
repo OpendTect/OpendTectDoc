@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport PreserveMappedStyles="false" CreateNewStylesheet="True" InlineFormatting="Convert" UseFirstHeadingAsTopicTitle="True" UseMaxCharLimit="False" MaxCharLimit="10000" UseMinCharLimit="True" MinCharLimit="50" AddContinuedLinks="False" ContinuedLinkFormat="(continued in {title})" AddContinuedFromLinks="False" ContinuedFromLinkFormat="(continued from {title})" FilenameLength="24" AutoFitTables="False" UseHeaderRows="False" TableStyles="ProjectStyleSheet" UseListBullets="True" ConvertEquations="True" GeneratePageLayouts="False" PageBreaks="Convert" KeepSourceLinks="False" AutoSync="False" Stylesheet="../../Content/Resources/Stylesheets/Styles.css" LastImport="2026-11-27T13:34:41.0874899+01:00">
+    <Files>
+        <Url Source="file:///C:/Users/mark/Downloads/Installation via Installation Manager Windows.docx" AbsoluteSource="file:///C:/Users/mark/Downloads/Installation via Installation Manager Windows.docx" />
+    </Files>
+    <ExcludedFiles />
+    <CollectedSourceFiles />
+    <SkippedSourceFiles />
+    <GeneratedFiles>
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation.png" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_1.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_2.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_1.png" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_2.png" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_3.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_3.png" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_4.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Images/Installation via Installation Manager Windows/Installation via Installation_5.jpg" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Installation via Installation.htm" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../TOCs/Installation via Installation Manager Windows.fltoc" TimeStamp="27/11/2026 13:34:18" />
+        <Url Source="../../Content/Resources/Stylesheets/Styles.css" TimeStamp="27/11/2026 13:34:18" />
+    </GeneratedFiles>
+    <ParagraphStyles>
+        <Map From="Heading 1" To="h1" Style="Flare" />
+        <Map From="Heading 2" To="h2" Style="Flare" />
+    </ParagraphStyles>
+    <CharacterStyles />
+    <NewTopicStyles>
+        <StyleName Name="Heading 1" />
+    </NewTopicStyles>
+</MsWordImport>

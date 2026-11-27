@@ -1,5 +1,7 @@
 /*<meta />*/
 
+/*<meta sourceDocument="C:\Users\mark\Downloads\Installation via Installation Manager Windows.docx" />*/
+
 body
 {
 	font-family: Arial;
@@ -305,5 +307,213 @@ div.pagebreak
 figcaption.figuretext
 {
 	margin-left: 20px;
+}
+
+span.span_1
+{
+	color: #1155CC;
+	text-decoration: underline;
+}
+
+img.img_1
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 625px;
+	height: 332px;
+}
+
+img.img_2
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 625px;
+	height: 216px;
+}
+
+img.img_3
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 624px;
+	height: 221px;
+}
+
+img.img_4
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 624px;
+	height: 321px;
+}
+
+ol.ol_1
+{
+	padding-left: 0px;
+	list-style-type: decimal;
+	margin-left: 36pt;
+}
+
+p.p_1
+{
+	text-indent: 36pt;
+}
+
+img.img_5
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 466px;
+	height: 327px;
+}
+
+img.img_6
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 624px;
+	height: 440px;
+}
+
+span.span_2
+{
+	font-weight: bold;
+}
+
+img.img_7
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 278px;
+	height: 98px;
+}
+
+img.img_8
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 258px;
+	height: 253px;
+}
+
+img.img_9
+{
+	visibility: visible;
+	mso-wrap-style: square;
+	width: 399px;
+	height: 102px;
+}
+
+p.p_2
+{
+	margin-left: 36pt;
+}
+
+col.col_1
+{
+	width: 100pt;
+}
+
+col.col_2
+{
+	width: 350pt;
+}
+
+p.p_3
+{
+	orphans: 2;
+	widows: 2;
+	border-top-style: none;
+	border-left-style: none;
+	border-bottom-style: none;
+	border-right-style: none;
+	font-weight: bold;
+}
+
+td.td_1
+{
+	padding-top: 5pt;
+	padding-left: 5pt;
+	padding-bottom: 5pt;
+	padding-right: 5pt;
+	border-top-width: 1pt;
+	border-left-width: 1pt;
+	border-bottom-width: 1pt;
+	border-right-width: 1pt;
+}
+
+p.p_4
+{
+	orphans: 2;
+	widows: 2;
+	border-top-style: none;
+	border-left-style: none;
+	border-bottom-style: none;
+	border-right-style: none;
+	text-align: center;
+	font-weight: bold;
+}
+
+td.td_2
+{
+	padding-top: 5pt;
+	padding-left: 5pt;
+	padding-bottom: 5pt;
+	padding-right: 5pt;
+	border-top-width: 1pt;
+	border-right-width: 1pt;
+	border-bottom-width: 1pt;
+}
+
+p.p_5
+{
+	orphans: 2;
+	widows: 2;
+}
+
+td.td_3
+{
+	padding-top: 5pt;
+	padding-left: 5pt;
+	padding-bottom: 5pt;
+	padding-right: 5pt;
+	border-left-width: 1pt;
+	border-bottom-width: 1pt;
+	border-right-width: 1pt;
+}
+
+p.p_6
+{
+	font-weight: bold;
+}
+
+td.td_4
+{
+	padding-top: 5pt;
+	padding-left: 5pt;
+	padding-bottom: 5pt;
+	padding-right: 5pt;
+	border-right-width: 1pt;
+	border-bottom-width: 1pt;
+}
+
+tr.tr_1
+{
+	height: 21pt;
+}
+
+p.p_7
+{
+	orphans: 2;
+	widows: 2;
+	border-top-style: none;
+	border-left-style: none;
+	border-bottom-style: none;
+	border-right-style: none;
+}
+
+table.table_1
+{
+	margin-left: 36pt;
 }
 

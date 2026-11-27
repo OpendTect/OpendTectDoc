@@ -35,8 +35,8 @@
       Title="[%=System.LinkedTitle%]"
       Link="/Content/Installation/OpendTect.htm">
       <TocEntry
-        Title="[%=System.LinkedTitle%]"
-        Link="/Content/Installation/OpendTect/Installing-OpendTect-on-Windows.htm" />
+        Title="[%=System.LinkedFile%]"
+        Link="/Content/Installation/OpendTect/Installing-OpendTect-on-Windows.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
       <TocEntry
         Title="[%=System.LinkedTitle%]"
         Link="/Content/Installation/OpendTect/Installing-OpendTect-on-Linux.htm"></TocEntry>
@@ -62,10 +62,11 @@
         Link="/Content/Installation/OpendTect/Prepare-offline-installation-packages.htm"></TocEntry>
       <TocEntry
         Title="[%=System.LinkedTitle%]"
-        Link="/Content/Installation/OpendTect/Install-OpendTect-via-offline-installation-package.htm" />
-      <TocEntry
-        Title="[%=System.LinkedTitle%]"
-        Link="/Content/Installation/OpendTect/Setup-Python-Settings.htm" />
+        Link="/Content/Installation/OpendTect/Setup-Python-Settings.htm">
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/Installation/OpendTect/Install-OpendTect-via-offline-installation-package.htm" />
+      </TocEntry>
       <TocEntry
         Title="[%=System.LinkedTitle%]"
         Link="/Content/Installation/OpendTect/Setup-Distributed-Computing.htm"></TocEntry>

@@ -23,7 +23,8 @@
   SearchEngine="MadCapSearch"
   ResultsPerPage="20"
   AbstractLength="306"
-  MobileBreakpoint="773">
+  MobileBreakpoint="773"
+  MasterToc="/Project/TOCs/Master.fltoc">
   <PrintedOutput
     CollapseMargins="true" />
   <MicroContentSearch>

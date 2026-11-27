@@ -1,20 +1,145 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
-    <head>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="en-us">
+    <head><title></title>
+        <link href="../../Resources/Stylesheets/Styles.css" rel="stylesheet" />
     </head>
     <body>
-        <MadCap:conditionalText MadCap:conditions="Default.ScreenOnly">
-            <h1>Installing OpendTect on Windows</h1>
-        </MadCap:conditionalText>
-        <MadCap:conditionalText MadCap:conditions="Default.PrintOnly">
-            <p />
-            <h3 style="page-break-before: avoid">Installing OpendTect on Windows</h3>
-        </MadCap:conditionalText>
-        <p> OpendTect Pro and OpendTect Pro + Plugins (the commercial products) or OpendTect (the free version) together with Python packages, offline OpendTect and dGB&#160;Plugins documentation and Developer Tools can be installed via the OpendTect Installation Manager (OpendTect_Installer_win64.exe) or via an offline package.<br /></p>&#160;<MadCap:conditionalText MadCap:conditions="Default.ScreenOnly"><h2>Installation via Installation Manager</h2></MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="Default.PrintOnly"><p /><h4 style="page-break-before: avoid">Installation via Installation Manager</h4></MadCap:conditionalText><ol><li>The Installation Manager is available for download via the appropriate platform link on the <a href="https://dgbes.com/software/download" target="_blank">download page</a> of the dGB website.<br /><br /><img src="../../Resources/Images/installation-download-installer-windows.png" class="General_Image" style="width: 770px;height: 415px;" /><br /><figcaption class="figuretext"><small>Figure:&#160;OpendTect download page</small></figcaption><br /><br /></li><li>The Installation Manager is a wizard to install/update the existing OpendTect (Latest / Previous) releases. The release type field is used to select the release that is needed to be installed/updated. The installer gives you the choices as seen below:<br /><img src="../../Resources/Images/installation-manager-70-windows.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure:&#160;OpendTect Installation Manager</small></figcaption><br /><br /></li><li>If it is a fresh installation then you may keep the proposed installation base directory or choose your own. If it is an update then select its installation base directory. To install commercial - and free products on the same system, the commercial and free products must be placed in separate installation folders, e.g. <i>C:\Program Files\OpendTectFree</i> and <i>C:\Program Files\OpendTectPro</i>. Now click Proceed.<br /><br /><b>Please note:</b> installing in <i>C:\Program Files\OpendTect</i> will require administrative rights. In case you want to prevent using the administrative rights then we suggest to install into a folder on which a normal user has permissions, e.g. into <i>C:\Users\username\OpendTect</i><br /><br /></li><li>Select the package type of OpendTect you want to install. Please note that this window will only popup when installing a fresh OpendTect or OpendTect Pro installation. <br /><br />Option <i>OpendTect Pro (Commercial)</i> will automatically select packages OpendTect Pro and Miniconda3. OpendTect Pro is the extended version of OpendTect.<br />Option <i>OpendTect (Free)</i> will automatically select OpendTect and Miniconda3.  OpendTect is a free open source seismic interpretation system and software development platform.<br /><br />Documentation and Development Tools packages are not automatically selected. It is possible to add packages at a later time.<br /><br />To read more about OpendTect licensing, please refer to our <a href="https://dgbes.com/software/licenses" target="_blank">webpage of licensing types</a>.<br /><img src="../../Resources/Images/installation-product-selection-opendtectpro-windows.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure:&#160;OpendTect Installer Package Selection window</small></figcaption><br /><br /></li><li>The OpendTect Installation Manager identifies the platform on which it is running. This information is then anonymized prior to it being sent to OpendTect. We use this anonymous data solely for the purpose of getting a picture of OpendTect usage and thus improving our support capabilities.<br /><br /></li><li>The next window of the wizard is the OpendTect Package&#160;Manager. Multiple items can be toggled on or off by checking the boxes. Optionally, the relevant package combination could also be selected from the top list box.
-<br /><img src="../../Resources/Images/installation-package-selection.png" class="General_Image" /><br /><img src="../../Resources/Images/installation-package-manager-70-windows.png" class="General_Image" style="width: 770px;height: 518px;" /><br /><figcaption class="figuretext"><small>Figure: OpendTect Package Manager</small></figcaption><br /><br /></li><li>The installation manager will automatically recognize the previously installed version at the selected path and will prompt it in the <i>Installed version</i> field.
-				To read more about a particular item in the list, select the item by clicking on it and
-			read the description on to the right panel. For example, Machine Learning:<br /><img src="../../Resources/Images/installation-manager-right-panel-ml-windows.png" class="General_Image" style="width: 525px;height: 382px;" /><br /><figcaption class="figuretext"><small>Figure:&#160;Machine Learning information in right panel of OpendTect Installation Manager</small></figcaption><br /><br /></li><li><b>Please note:</b>&#160;In order to get an out of the box experience with the Machine Learning plugin you should select the Python CUDA 11 (GPU) package for training on the Nvidia GPU. It is also possible to select the Python MKL (CPU), with Intel™ Math Kernel Library, environment for training on the CPU only. The base Miniconda3 Python environment will always be installed. More information about <a href="../../System_Requirements/Windows.htm" title="system requirements for Machine Learning on Windows" alt="system requirements for Machine Learning on Windows">system requirements for Machine Learning</a> are available.<br /><br /></li><li>After selecting the packages for installation click on Install to start the installation. You will first get a window that downloads the files from the download server. After downloading the packages they will be unpacked to the installation path.<br /><img src="../../Resources/Images/installation-downloading-files-windows.png" class="General_Image" /> <img src="../../Resources/Images/installation-archive-unpacker-windows.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure:&#160;Example of downloading files and archive unpacker windows</small></figcaption><br /><br /></li><li>If, for any reason, you should choose to abort the installation mid-download, you
-				will see the following window appear:
-			<br /><img src="../../Resources/Images/installation-stopped-accessing-windows.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure: Stopped accessing download.opendtect.org</small></figcaption><br /><br />This gives you various options, including increasing the time-out from its default setting, changing the download server or changing the Proxy settings. One thing that can be tried is temporarily (partly) disable the Windows firewall to find out whether that helps.<br /><br /></li><li>The installation will finish with giving an overview of the installed packages. Here is an overview for the OpendTect Pro (Commercial) installation:<br /><img src="../../Resources/Images/installation-installed-information-windows.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure: Overview of installed packages</small></figcaption><br /><br /></li><li>After the installation is finished the Manage Firewall Program Rule window appears. This window gives the possibility to add rules for a selection of OpendTect and Python executables to the Windows Firewall. For more information please see the 
-			<MadCap:conditionalText MadCap:conditions="Default.ScreenOnly"><a href="Firewall-Rules-and-Open-Ports.htm" target="_self">Firewall rules and ports chapter</a></MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="Default.PrintOnly"><a href="#Firewall Rules and Open Ports" target="_parent">Firewall rules and ports chapter</a></MadCap:conditionalText>.<br /><br />Please note that for adding rules to the firewall elevated rights are needed. <br /><br /><img src="../../Resources/Images/installation-manage-firewall-rule.png" class="General_Image" /><br /><figcaption class="figuretext"><small>Figure: Manage Firewall Program&#160;Rule</small></figcaption><br /><br /></li><li>To start OpendTect double click the desktop icon <i>OpendTect <MadCap:variable name="Variables.VersionNumber" /></i> or the App <i>OpendTect <MadCap:variable name="Variables.VersionNumber" /></i> from the Start menu. Alternatively one can browse into the installation directory and run <i>od_main.exe</i> from <i>C:\Program Files\OpendTect\<MadCap:variable name="Variables.VersionNumber" />\bin\win64\Release</i>. <br /></li><br /><br /></ol><MadCap:conditionalText MadCap:conditions="Default.ScreenOnly"><h2>Installer logging</h2></MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="Default.PrintOnly"><p /><h4 style="page-break-before: avoid">Installer logging</h4></MadCap:conditionalText><p>The installer logs to a logfile. If something goes wrong during installation please look into the following files:</p><ul><li>%TEMP%\username_od_instmgr_install_log.txt</li><li>%TEMP%\username_od_instmgr_updcheck_log.txt</li></ul></body>
+        <h1>
+            <MadCap:conditionalText MadCap:conditions="Default.ScreenOnly">
+                <h1>Installing OpendTect on Windows</h1>
+            </MadCap:conditionalText>
+            <MadCap:conditionalText MadCap:conditions="Default.PrintOnly">
+                <p />
+                <h3 style="page-break-before: avoid">Installing OpendTect on Windows</h3>
+            </MadCap:conditionalText>
+        </h1>
+        <p> OpendTect Pro and OpendTect Pro + Plugins (the commercial products) or OpendTect (the free version) together with Python packages, offline OpendTect and dGB&#160;Plugins documentation and Developer Tools can be installed via the OpendTect Installation Manager (OpendTect_Installer_win64.exe) or via an offline package.<br /></p>
+        <p>&#160;<MadCap:conditionalText MadCap:conditions="Default.ScreenOnly"><h2>Installation via Installation Manager</h2></MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="Default.PrintOnly"><p /><h4 style="page-break-before: avoid">Installation via Installation Manager</h4></MadCap:conditionalText></p>
+        <ol start="1" class="ol_1">
+            <li>
+                <p>The Installation Manager is available for download via the appropriate platform link on the <a href="https://dgbes.com/software/download/"><span class="span_1">download page</span></a> of the dGB website. </p>
+                <p>
+                    <img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation.jpg" class="img_1" />
+                </p>
+                <p><small>Figure: OpendTect download page </small>
+                </p>
+            </li>
+            <li>
+                <p>The first window is the OpendTect Installer Launcher. It is a wizard to install or update an OpendTect release. Under Action, choose "Install/Update OpendTect on this device". The same window also offers "Download offline installer for another device" and "Uninstall an existing installation". The installer gives you the choices as seen below:</p>
+                <p>
+                    <img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation.png" class="img_2" />
+                </p>
+                <p><small>Figure: OpendTect Installer Launcher</small>
+                </p>
+                <p>&#160;</p>
+            </li>
+            <li>
+                <p>Choose the installation type. Current User installs OpendTect for the account that is running the installer. All User installs OpendTect for the Admin. Windows asks for administrator approval once, the installer is copied to C:\Program Files\dGB Earth Sciences\Installer, and the installation continues from that copy. When the downloaded installer is already running as administrator, the installation is for all users and the installation type is not shown.</p>
+            </li>
+            <li>
+                <p>If it is a new installation, you may keep the proposed installation folder or choose your own. If it is an update, then select its installation folder. The proposed folder is the folder used for the previous installation of that type. Otherwise it is:</p>
+                <p>Current User: C:\Users\&lt;username&gt;\AppData\Local\Programs\dGB Earth Sciences\OpendTect</p>
+                <p>All User: C:\Program Files\dGB Earth Sciences\OpendTect</p>
+            </li>
+            <li>
+                <p>OpendTect Pro and OpendTect Community are placed in that same installation folder. The release is a directory in the folder, and the edition is a directory in the release. For example, C:\Program Files\dGB Earth Sciences\OpendTect\2026.1\Pro and C:\Program Files\dGB Earth Sciences\OpendTect\2026.1\Community. Now click Proceed. Please note: installing in C:\Program Files\dGB Earth Sciences\OpendTect requires administrative rights. To install without administrative rights, choose Current User, or choose a folder on which a normal user has permissions.</p>
+            </li>
+            <li>
+                <p>The button beside the installation folder opens the list of installation folders. Primarily, the existing list of installations are populated using the existing shortcuts, start menu and registry entries.Also, you can add a folder, remove a folder from the list or change the order.<br /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_1.jpg" class="img_3" /><br /><small>Figure: List of installation folders</small></p>
+            </li>
+            <li>
+                <p>The next window is the OpendTect Installation Manager. The release list is read from the download site. When the installation folder already contains an OpendTect installation, choose "Install new" or "Manage existing installation". For a fresh installation, choose "Install new" and select the release. The stable release is selected when one is available.</p>
+                <p>
+                    <img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_2.jpg" class="img_4" />
+                </p>
+            </li>
+        </ol>
+        <p class="p_1"><small>Figure: OpendTect Installation Manager</small>
+        </p>
+        <ol start="8" class="ol_1">
+            <li>
+                <p>Now click Proceed.</p>
+            </li>
+            <li>
+                <p>The next window of the wizard is the OpendTect Package Selection Manager. Its title shows whether this is a new installation or an update, the release name, and the application directory. Multiple items can be toggled on or off by checking the boxes. For OpendTect Pro, the relevant package combination can also be selected from the list above the packages.<br /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_1.png" class="img_5" /><br />Figure: OpendTect Package Selection Manager</p>
+            </li>
+            <li>
+                <p>The installation manager recognizes the previously installed version at the selected path and shows it in the Installed version field. The Available version, the Download size and the Installed size are shown beside it. To read more about a particular item in the list, select the item by clicking on it and read the description on the right panel. For example, Machine Learning:<br /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_2.png" class="img_6" /><br /><small>Figure: Machine Learning information in the right panel of the OpendTect Package Selection Manager</small></p>
+            </li>
+            <li>
+                <p><span class="span_2">Please note</span>: In order to get an out of the box experience with the Machine Learning plugin, select the Python package listed for training on the Nvidia GPU. It is also possible to select the Python package listed for training on the CPU only. The recommended Python environment is selected together with OpendTect Pro or OpendTect. When a Python environment in the installation is obsolete, the installer asks which replacement to install. More information about system requirements for Machine Learning is available.</p>
+            </li>
+            <li>
+                <p>After selecting the packages for installation click on Install to start the installation. A progress window will be displayed while downloading the files from the download server. After downloading, the packages are unpacked to the installation path.<br /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_3.jpg" class="img_7" /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_3.png" class="img_7" /><br /><br /><small>Figure: Example of downloading files and archive unpacker windows</small></p>
+            </li>
+            <li>
+                <p>The installation finishes by displaying an overview of the installed, updated, re-installed and removed packages. Here is an overview for the OpendTect Pro installation:</p>
+                <p>
+                    <img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_4.jpg" class="img_8" />
+                </p>
+                <p><small>Figure: Overview of installed packages</small>
+                </p>
+            </li>
+            <li>
+                <p>After a new installation is finished, the Manage Firewall Program Rule window appears. This window gives the possibility to add rules for a selection of OpendTect and Python executables to the Windows Firewall. For more information please see the Firewall rules and ports chapter. Please note that for adding rules to the firewall, elevated rights are needed.</p>
+            </li>
+            <li>
+                <p>The installer then asks: "Do you want to install/update/manage other OpendTect installations?" Continue returns to the Installation Manager. Close Installer closes the wizard.<br /><img src="../../Resources/Images/Installation via Installation Manager Windows/Installation via Installation_5.jpg" class="img_9" /></p>
+                <p>&#160;</p>
+            </li>
+            <li>
+                <p>To start OpendTect, double-click the desktop icon OpendTect Pro 2026.1, or the app OpendTect Pro 2026.1 from the Start menu.</p>
+            </li>
+        </ol>
+        <h2>Installer logging</h2>
+        <p class="p_2">&#160;</p>
+        <p class="p_2">The installer logs to a logfile. If something goes wrong during installation please look into the following files:<br /></p>
+        <table class="table_1">
+            <col class="col_1" style="width: 134pt;" />
+            <col class="col_2" style="width: 588pt;" />
+            <tbody>
+                <tr>
+                    <td class="td_1">
+                        <p class="p_3">Installation-type</p>
+                    </td>
+                    <td class="td_2">
+                        <p class="p_4">File-Path</p>
+                    </td>
+                </tr>
+                <tr class="tr_1">
+                    <td rowspan="2" class="td_3">
+                        <p class="p_5" style="text-align: center;">Current-User</p>
+                    </td>
+                    <td class="td_4">
+                        <p class="p_6"><span style="font-weight: normal;">%LOCALAPPDATA%\dGB Earth Sciences\Installer\logs\&lt;username&gt;_od_instmgr_install_log.txt</span>
+                        </p>
+                    </td>
+                </tr>
+                <tr class="tr_1">
+                    <td class="td_4">
+                        <p>%LOCALAPPDATA%\dGB Earth Sciences\Installer\logs\&lt;username&gt;_od_instmgr_updcheck_log.txt</p>
+                    </td>
+                </tr>
+                <tr class="tr_1">
+                    <td rowspan="2" class="td_3">
+                        <p class="p_7" style="text-align: center;">All-User</p>
+                    </td>
+                    <td class="td_4">
+                        <p> %ProgramData%\dGB Earth Sciences\Installer\logs\&lt;username&gt;_od_instmgr_install_log.txt</p>
+                    </td>
+                </tr>
+                <tr class="tr_1">
+                    <td class="td_4">
+                        <p> %ProgramData%\dGB Earth Sciences\Installer\logs\&lt;username&gt;_od_instmgr_updcheck_log.txt</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="p_2">&#160;</p>
+        <p class="p_2">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
 </html>
