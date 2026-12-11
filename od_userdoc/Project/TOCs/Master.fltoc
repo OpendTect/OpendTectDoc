@@ -209,6 +209,9 @@
       <TocEntry
         Title="[%=System.LinkedTitle%]"
         Link="/Content/OpendTect_Trees_And_Elements/Horizon/Set_Z_Values.htm" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/OpendTect_Trees_And_Elements/Horizon/Pick Horizon Data.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
     </TocEntry>
     <TocEntry
       Title="[%=System.LinkedTitle%]"
