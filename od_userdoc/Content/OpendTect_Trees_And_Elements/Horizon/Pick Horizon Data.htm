@@ -4,9 +4,52 @@
     </head>
     <body>
         <h3>3.7.13 <MadCap:keyword term="Pick Horizon Data" />Pick Horizon Data</h3>
-        <p>This utility serves well  for gridding sparse data associated with a mapped horizon.</p>
-        <p>Typically it would be used for gridding well data  by copy-pasting the data into the table followed by interpolating the points using one of the available gridding algorithms.</p>
+        <p>
+            <img src="../../Resources/Images/OpendTect_Trees_and_Elements/horizon_pick_horizon_data.png" style="width: 650px;height: auto;" class="General_Image" />
+        </p>
+        <p>This utility is launched from the Basemap (<i>Processing &gt; Pick/Grid Horizon Data...</i>) or from a 3D Horizon entry in the tree (<i>Workflows &gt; Pick/Grid Horizon Data...</i>).</p>
+        <p>It is used to grid data points along a mapped horizon and is especially useful for gridding data from deviated wells by picking locations at the intersection of well tracks and the mapped horizon.</p>
         <p>&#160;</p>
+        <p style="font-weight: bold;">Typical Applications</p>
+        <ul>
+            <li>
+                <p>Gridding depth error maps</p>
+            </li>
+            <li>
+                <p>Gridding average velocity maps for time-depth conversion</p>
+            </li>
+            <li>
+                <p>Gridding well data</p>
+                <p>&#160;</p>
+            </li>
+        </ul>
+        <p style="font-weight: bold;">Populating the Table</p>
+        <p>You can populate the data table using one of three methods:</p>
+        <ol>
+            <li>
+                <p>Pick and Paste: Pick locations directly on the horizon (using the <img src="../../Resources/Images/Icons/seedpickmode.png" class="Icons" />   icon), then copy and paste the corresponding values into the Value column from an external source.</p>
+            </li>
+            <li>
+                <p>Import from ASCII: Copy and paste the contents of an ASCII file—containing rows of Inlines, Crosslines, X, Y, Z, and Values—directly into the table to populate all columns at once.</p>
+            </li>
+            <li>
+                <p>Import from Crossplot: Populate the table directly from crossplot data (using the <img src="../../Resources/Images/Icons/import.png" class="Icons" />   icon).</p>
+            </li>
+        </ol>
+        <p>&#160;</p>
+        <p><b>Gridding and Saving</b>
+        </p>
+        <ol>
+            <li>
+                <p>Once the table is complete, click the <i>Settings</i> icon <img src="../../Resources/Images/Icons/settings.png" class="Icons" /> to select your gridding algorithm and configure its parameters.</p>
+            </li>
+            <li>
+                <p>Click <i>Interpolate</i> to grid the points.</p>
+            </li>
+            <li>
+                <p>Click <i>Save</i> to store the gridded result as Horizon Data.</p>
+            </li>
+        </ol>
         <p>&#160;</p>
     </body>
 </html>
