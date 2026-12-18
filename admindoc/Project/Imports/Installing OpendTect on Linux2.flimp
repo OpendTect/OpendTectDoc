@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder="Installation\OpendTect"
+  Stylesheet="file:///E:/Documentation/OpendTectDoc_8_0/admindoc/Content/Resources/Stylesheets/Styles.css"
+  PreserveMappedStyles="false"
+  LastImport="2026-12-18T12:32:51.4421093+01:00">
+  <Files>
+    <Url
+      Source="file:///C:/Users/mark/Downloads/Installing OpendTect on Linux.docx"
+      AbsoluteSource="file:///C:/Users/mark/Downloads/Installing OpendTect on Linux.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_18.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_19.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_20.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_21.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_22.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_23.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_24.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_25.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_26.jpg"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Installation/OpendTect/Installing OpendTect on Linux.htm"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../TOCs/Installing OpendTect on Linux2.fltoc"
+      TimeStamp="18/12/2026 12:32:46" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Styles.css"
+      TimeStamp="18/12/2026 12:32:46" />
+  </GeneratedFiles>
+  <ParagraphStyles>
+    <Map
+      From="Heading 2"
+      To="h2"
+      Style="Flare" />
+  </ParagraphStyles>
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

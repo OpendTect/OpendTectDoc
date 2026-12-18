@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="en-us">
+    <head><title></title>
+        <link href="../../Resources/Stylesheets/Styles.css" rel="stylesheet" />
+    </head>
+    <body>
+        <h3>Installing OpendTect on Linux</h3>
+        <p>OpendTect Pro and OpendTect Pro + Plugins (the commercial products) or OpendTect Community (the free version) together with Python packages, offline OpendTect and dGB Plugins documentation and Developer Tools can be installed via the OpendTect Installation Manager (OpendTect_Installer_lux64.sh) or via an offline package.</p>
+        <p class="p_6">Required system libraries</p>
+        <p>As written in the Linux System Requirements, OpendTect requires several system libraries. To be able to successfully launch the OpendTect Installer and OpendTect itself you have to make sure that these system libraries are present:</p>
+        <ul>
+            <li>
+                <p>csh</p>
+            </li>
+            <li>
+                <p>libatomic</p>
+            </li>
+            <li>
+                <p>libopengl</p>
+            </li>
+            <li>
+                <p>xcb</p>
+            </li>
+        </ul>
+        <p class="p_6">xcb</p>
+        <p>How to check for xcb? This differs per distro:</p>
+        <ul>
+            <li>
+                <p>Debian/Ubuntu: sudo apt list --installed | grep xcb</p>
+            </li>
+            <li>
+                <p>RHEL/Rocky/AlmaLinux: dnf list installed | grep xcb</p>
+            </li>
+            <li>
+                <p>OpenSUSE: zypper search --installed-only xcb</p>
+            </li>
+        </ul>
+        <p>&#160;</p>
+        <p>How to install xcb? This differs per distro:</p>
+        <ul>
+            <li>
+                <p>Debian/Ubuntu: sudo apt install libx11-xcb1 libxcb-util1 libxcb1</p>
+            </li>
+            <li>
+                <p>RHEL/Rocky/AlmaLinux: dnf install libxcb xcb-util xcb-util-cursor xcb-util-image xcb-util-keysyms xcb-util-renderutil xcb-util-wm</p>
+            </li>
+            <li>
+                <p>OpenSUSE: zypper install libX11-xcb1 libxcb-util1 libxcb1</p>
+            </li>
+        </ul>
+        <p>&#160;</p>
+        <h4>Installation via Installation Manager</h4>
+        <ol start="1" class="ol_1">
+            <li>
+                <p>The Installation Manager is available for download via the appropriate platform link on the<a href="https://dgbes.com/software/download/"><span class="span_1"> download page</span></a> of the dGB website.</p>
+            </li>
+        </ol>
+        <p>&#160;</p>
+        <p>
+            <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_27.jpg" class="img_1" style="height: auto;" />
+            <br /><small>Figure: OpendTect download page</small>
+        </p>
+        <p>&#160;</p>
+        <ol start="2" class="ol_1">
+            <li>
+                <p>After downloading the installer, open a terminal window. Change the directory to the directory where the installer has been downloaded, then run:</p>
+                <p><i style="font-family: 'Courier New'; font-style: normal;">sh OpendTect_Installer_lux64.sh</i>
+                </p>
+            </li>
+        </ol>
+        <p><b>Please note</b>: to be able to run the installer, csh needs to be installed. The installer looks for /bin/csh. When that file is missing it reports: "You do not have csh installed which is required by OpendTect. Please install csh or contact your system administrator."</p>
+        <p>This unpacks the OpendTect Installer into the /tmp directory and then runs the Installer. When a Qt platform library, zlib, png, freetype, or fontconfig is missing, the terminal reports the missing library and the window does not open. Install that library and run the installer again.</p>
+        <p>&#160;</p>
+        <ol start="3" class="ol_1">
+            <li>
+                <p>The first window is the OpendTect Installer Launcher. It is a wizard to install or update an OpendTect release. Under Action, choose "Install/Update OpendTect on this device". The same window also offers "Download offline installer for another device" and "Uninstall an existing installation". The installer gives you the choices as seen below:</p>
+                <p>
+                    <br />
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_28.jpg" class="img_10" />
+                </p>
+                <p><small>Figure: OpendTect Installer Launcher</small>
+                    <br />
+                </p>
+            </li>
+            <li>
+                <p>Choose the installation type. User installs OpendTect for the account that is running the installer, in a folder inside the home directory. Network installs OpendTect in a folder outside the home directory, for example on a shared disk. The account that runs the installer must be able to write that folder. When this account cannot write the folder, the installation stops and asks you to check the permissions. When a Network installation is already recorded and no User installation is recorded, Network is selected.</p>
+            </li>
+        </ol>
+        <p>&#160;</p>
+        <ol start="5" class="ol_1">
+            <li>
+                <p>If it is a new installation, you may keep the proposed installation folder or choose your own. If it is an update then select its installation folder. The proposed folder is the folder used for the previous installation of that type. For User, when no previous folder is recorded, it is:</p>
+                <p><span style="font-family: 'Courier New';">~/.local/share/dGB_Earth_Sciences/OpendTect</span>
+                    <br />
+                </p>
+            </li>
+        </ol>
+        <ol start="6" class="ol_1">
+            <li>
+                <p>A Network installation has no proposed folder until one has been used before. Choose a folder outside the home directory, for example /mnt/network/apps/dGB_Earth_Sciences/OpendTect. A folder inside the home directory is a User installation. A folder under /tmp is rejected.</p>
+            </li>
+            <li>
+                <p>OpendTect Pro and OpendTect Community are placed in that same installation folder. The release is a directory in the folder, and the edition is a directory in the release. For example, /home/your_username/.local/share/dGB_Earth_Sciences/OpendTect/2026/Pro and /home/your_username/.local/share/dGB_Earth_Sciences/OpendTect/2026/Community. Now click Proceed.</p>
+            </li>
+            <li>
+                <p>On the first successful installation, the installer copies itself so that later launches use that copy. A User installation copies it to /home/your_username/.local/share/dGB_Earth_Sciences/Installer. A Network installation copies it to &lt;basedirectory&gt;/Installer. Other machines that use the share start the installer from that Installer directory.</p>
+            </li>
+            <li>
+                <p>The button beside the installation folder opens the list of installation folders. You can add a folder, remove a folder from the list, change the order, or scan the computer for existing installations.</p>
+                <p>
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_29.jpg" class="img_10" />
+                </p>
+            </li>
+        </ol>
+        <p class="p_1"><small>Figure: List of installation folders</small>
+        </p>
+        <ol start="10" class="ol_1">
+            <li>
+                <p>The next window is the OpendTect Installation Manager. The release list is read from the download site. When the installation folder already contains an OpendTect installation, choose "Install new" or "Manage existing installation". For a fresh installation, choose "Install new" and select the release. The stable release is selected when one is available.</p>
+                <p>Select the installation type of OpendTect you want to install. Please note that Pro and Community are offered when installing a fresh installation. Option Pro automatically selects the OpendTect Pro package and its recommended packages, including the recommended Python environment. OpendTect Pro is the commercial edition of OpendTect. It needs a license. It includes the advanced features (Basemap, Petrel Connection, Thalweg Tracker, VDS/ZGY support and others), commercial plugins, and priority support. Option Community automatically selects the OpendTect package and its recommended packages, including the recommended Python environment. OpendTect Community is a free open source seismic interpretation system and software development platform. Documentation and Developer Tools packages are not automatically selected. It is possible to add packages at a later time. To read more about OpendTect licensing, please refer to our webpage of licensing types.<br /></p>
+                <p>
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_30.jpg" class="img_11" />
+                    <br /><small>Figure: OpendTect Installation Manager</small>
+                </p>
+            </li>
+            <li>
+                <p>Now click Proceed.</p>
+            </li>
+            <li>
+                <p>The next window of the wizard is the OpendTect Package Selection Manager. Its title shows whether this is a new installation or an update, the release name, and the application directory. Multiple items can be toggled on or off by checking the boxes. For OpendTect Pro, the relevant package combination can also be selected from the list above the packages.</p>
+                <p>
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_31.jpg" class="img_12" />
+                    <br /><small>Figure: OpendTect Package Selection Manager</small>
+                </p>
+            </li>
+            <li>
+                <p>The installation manager recognizes the previously installed version at the selected path and shows it in the Installed version field. The Available version, the Download size and the Installed size are shown beside it. To read more about a particular item in the list, select the item by clicking on it and read the description on the right panel. For example, Machine Learning:<br /><br />Figure: Machine Learning information in the right panel of the OpendTect Package Selection Manager</p>
+            </li>
+            <li>
+                <p>The File list button shows the files of the selected package. Re-Install installs the selected package again.</p>
+            </li>
+            <li>
+                <p>After selecting the packages for installation click on Install to start the installation. You will first get a window that downloads the files from the download server. After downloading, the packages are unpacked to the installation path.<br /><img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_32.jpg" class="img_13" /><img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_33.jpg" class="img_14" /><br /><small>Figure: Example of downloading files and archive unpacker windows</small></p>
+            </li>
+            <li>
+                <p>The installation will finish with giving an overview of the installed, updated, re-installed and removed packages. Here is an overview for the OpendTect Pro installation:</p>
+                <p>
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_34.jpg" class="img_15" />
+                </p>
+                <p><small>Figure: Overview of installed packages</small>
+                </p>
+            </li>
+            <li>
+                <p>The installer then asks: "Do you want to install/update/manage other OpendTect installations?" Continue returns to the Installation Manager. Close Installer closes the wizard.</p>
+                <p>
+                    <img src="../../Resources/Images/Installing OpendTect on Linux/Installing OpendTect on Linux_35.jpg" class="img_16" />
+                </p>
+            </li>
+            <li>
+                <p>To start OpendTect, change the terminal directory to the application directory and run ./start_dtect. For example, a User installation of OpendTect Pro that is:</p>
+                <p><span style="font-family: 'Courier New';">cd /home/your_username/.local/share/dGB_Earth_Sciences/OpendTect/2026/Pro./start_dtect</span>
+                </p>
+            </li>
+        </ol>
+        <p>&#160;</p>
+        <ol start="19" class="ol_1">
+            <li>
+                <p>OpendTect Community uses the Community directory in place of Pro. A Network installation uses the same release and edition directories under the folder you chose. Alternatively, run od_main from the application directory bin/lux64/Release.</p>
+            </li>
+            <li>
+                <p>To update an existing installation, start the installer again, choose "Install/Update OpendTect on this device", and select the installation folder. In the OpendTect Installation Manager choose "Manage existing installation", select the installation, leave "Update / Add / Remove packages" selected, and click Manage. The package window shows the installed version and the available version. Change the package selection and click Install.</p>
+                <p>&#160;</p>
+            </li>
+        </ol>
+        <h4>Installer logging</h4>
+        <p class="p_2">The installer logs to a logfile. If something goes wrong during installation please look into the following files:</p>
+        <p>&#160;</p>
+        <p class="p_2">&#160;</p>
+        <table class="table_1">
+            <col class="col_3" />
+            <col class="col_2" />
+            <tbody>
+                <tr>
+                    <td class="td_1">
+                        <p class="p_12">Installation-type</p>
+                    </td>
+                    <td class="td_2">
+                        <p class="p_13">File-Path</p>
+                    </td>
+                </tr>
+                <tr class="tr_2">
+                    <td rowspan="2" class="td_3">
+                        <p class="p_5">Current-User</p>
+                    </td>
+                    <td class="td_4">
+                        <p class="p_6">~/.local/state/dGB_Earth_Sciences/Installer/logs/&lt;username&gt;_od_instmgr_install_log.txt</p>
+                    </td>
+                </tr>
+                <tr class="tr_2">
+                    <td class="td_4">
+                        <p>~/.local/state/dGB_Earth_Sciences/Installer/logs/&lt;username&gt;_od_instmgr_updcheck_log.txt</p>
+                    </td>
+                </tr>
+                <tr class="tr_2">
+                    <td rowspan="2" class="td_3">
+                        <p class="p_5">All-User</p>
+                    </td>
+                    <td class="td_4">
+                        <p>&lt;base_directory&gt;/dGB_Earth_Sciences/Installer/logs/&lt;username&gt;_od_instmgr_install_log.txt</p>
+                    </td>
+                </tr>
+                <tr class="tr_2">
+                    <td class="td_4">
+                        <p>&lt;base_directory&gt;/dGB_Earth_Sciences/Installer/logs/&lt;username&gt;_od_instmgr_updcheck_log.txt</p>
+                        <p>&#160;</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="p_2">&#160;</p>
+        <p class="p_2">&#160;</p>
+        <p class="p_2">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>
